@@ -2,14 +2,68 @@
 <html lang="ko"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Wooody's Studio</title>
+<meta name="description" content="Wooody's Studio는 작고 따뜻한 모바일 앱과 PC 게임을 만드는 인디 스튜디오입니다.">
 <link rel="stylesheet" href="style.css">
-<style>.hero{text-align:center;padding-top:60px}.hero h1{font-size:40px;margin:.3em 0 .1em}.hero p{color:#8a7466;margin:0}</style>
-</head><body><main class="hero">
-<h1>Wooody's Studio</h1>
-<p>모바일 앱과 PC 게임을 만듭니다.</p>
-<h2 style="border:0">앱</h2>
-<p>알록달록 (Android)</p>
-<h2>문의</h2>
-<p><a href="mailto:wooodysstudio@gmail.com">wooodysstudio@gmail.com</a></p>
-<p style="margin-top:3em"><a href="privacy/">개인정보처리방침</a> · <a href="privacy/en.html">Privacy Policy</a></p>
+<style>
+  main.home{max-width:960px}
+  .hero{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center;padding:56px 0 40px}
+  .hero h1{font-size:52px;line-height:1.1;margin:0 0 .3em;letter-spacing:-1px}
+  .hero p{font-size:19px;color:#6b5648;margin:0 0 1.4em}
+  .btn{display:inline-block;background:var(--ink);color:#FFF7EE;text-decoration:none;padding:12px 22px;border-radius:999px;font-weight:600}
+  .btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink);margin-left:8px}
+  .mix{position:relative;height:280px}
+  .mix span{position:absolute;width:190px;height:190px;border-radius:50%;mix-blend-mode:multiply;opacity:.9}
+  .mix .y{background:#F5C83B;left:10%;top:0}
+  .mix .b{background:#3E8FD8;left:42%;top:30px}
+  .mix .r{background:#EE6F6A;left:24%;top:95px}
+  section{padding:48px 0;border-top:1px solid #ecdccb}
+  section h2{border:0;margin:0 0 .8em;padding:0;font-size:26px}
+  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  .card{background:#fff;border-radius:20px;padding:26px;box-shadow:0 1px 0 #ecdccb}
+  .card h3{margin:0 0 .2em;font-size:22px}
+  .tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 10px;border-radius:999px;background:#FCE6CC;color:#9a5a2c;margin-right:6px}
+  .tag.soon{background:#e9eef5;color:#4a6382}
+  .card p{margin:.8em 0 0;color:#5c4a3e}
+  .card.dim{background:transparent;border:2px dashed #e2cfbb;box-shadow:none}
+  footer{border-top:1px solid #ecdccb;padding:28px 0;color:#8a7466;font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+  @media (max-width:720px){.hero{grid-template-columns:1fr;padding-top:32px}.hero h1{font-size:40px}.mix{height:220px}.mix span{width:150px;height:150px}.cards{grid-template-columns:1fr}}
+</style>
+</head><body><main class="home">
+
+<div class="hero">
+  <div>
+    <h1>Wooody's Studio</h1>
+    <p>손에 쥐면 기분 좋아지는 작고 따뜻한 앱과 게임을 만듭니다.<br>모바일과 PC(Steam)에서 만나요.</p>
+    <a class="btn" href="#works">작품 보기</a><a class="btn ghost" href="#contact">문의하기</a>
+  </div>
+  <div class="mix" aria-hidden="true"><span class="y"></span><span class="b"></span><span class="r"></span></div>
+</div>
+
+<section id="works">
+  <h2>작품</h2>
+  <div class="cards">
+    <div class="card">
+      <span class="tag">모바일</span><span class="tag soon">준비 중</span>
+      <h3>알록달록</h3>
+      <p><b>물감이 진짜로 섞이는 드로잉 앱.</b> 파랑 위에 노랑을 칠하면 초록이 됩니다. 펜, 마커, 크레용, 수채, 에어브러시로 색을 섞어 나만의 색을 만들어 보세요.</p>
+    </div>
+    <div class="card dim">
+      <span class="tag">PC · Steam</span><span class="tag soon">준비 중</span>
+      <h3>새 게임</h3>
+      <p>Steam에서 선보일 게임을 만들고 있습니다. 곧 소개할게요.</p>
+    </div>
+  </div>
+</section>
+
+
+<section id="contact">
+  <h2>문의</h2>
+  <p>앱 사용 문의, 버그 제보, 제안은 메일로 보내 주세요.<br>
+  <a href="mailto:wooodysstudio@gmail.com">wooodysstudio@gmail.com</a></p>
+</section>
+
+<footer>
+  <span>© 2026 Wooody's Studio</span>
+  <span><a href="privacy/">개인정보처리방침</a> · <a href="privacy/en.html">Privacy Policy</a></span>
+</footer>
 </main></body></html>

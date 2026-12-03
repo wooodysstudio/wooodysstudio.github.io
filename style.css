@@ -1,6 +1,6 @@
 :root{--ink:#3A2A22;--bg:#FFF7EE;--accent:#D98B55}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 -apple-system,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+body{word-break:keep-all;margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 -apple-system,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
 main{max-width:760px;margin:0 auto;padding:40px 20px 80px}
 h1{font-size:30px;margin:.2em 0}
 h2{font-size:20px;margin-top:2em;border-top:1px solid #ecdccb;padding-top:1.2em}
