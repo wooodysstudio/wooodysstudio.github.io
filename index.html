@@ -1,69 +1,130 @@
 <!DOCTYPE html>
 <html lang="ko"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Wooody's Studio</title>
-<meta name="description" content="Wooody's Studio는 작고 따뜻한 모바일 앱과 PC 게임을 만드는 인디 스튜디오입니다.">
+<title>Wooody's Studio — 인디 게임 & 앱 스튜디오</title>
+<meta name="description" content="Wooody's Studio는 PC(Steam) 게임과 모바일 앱을 만드는 인디 스튜디오입니다.">
+<meta name="theme-color" content="#040F35">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Wooody's Studio">
+<meta property="og:description" content="한 턴만 더, 한 장만 더. 자꾸 손이 가는 게임과 앱을 만드는 인디 스튜디오">
+<meta property="og:url" content="https://wooodysstudio.github.io/">
+<meta property="og:image" content="https://wooodysstudio.github.io/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
-<style>
-  main.home{max-width:960px}
-  .hero{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center;padding:56px 0 40px}
-  .hero h1{font-size:52px;line-height:1.1;margin:0 0 .3em;letter-spacing:-1px}
-  .hero p{font-size:19px;color:#6b5648;margin:0 0 1.4em}
-  .btn{display:inline-block;background:var(--ink);color:#FFF7EE;text-decoration:none;padding:12px 22px;border-radius:999px;font-weight:600}
-  .btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink);margin-left:8px}
-  .mix{position:relative;height:280px}
-  .mix span{position:absolute;width:190px;height:190px;border-radius:50%;mix-blend-mode:multiply;opacity:.9}
-  .mix .y{background:#F5C83B;left:10%;top:0}
-  .mix .b{background:#3E8FD8;left:42%;top:30px}
-  .mix .r{background:#EE6F6A;left:24%;top:95px}
-  section{padding:48px 0;border-top:1px solid #ecdccb}
-  section h2{border:0;margin:0 0 .8em;padding:0;font-size:26px}
-  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-  .card{background:#fff;border-radius:20px;padding:26px;box-shadow:0 1px 0 #ecdccb}
-  .card h3{margin:0 0 .2em;font-size:22px}
-  .tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 10px;border-radius:999px;background:#FCE6CC;color:#9a5a2c;margin-right:6px}
-  .tag.soon{background:#e9eef5;color:#4a6382}
-  .card p{margin:.8em 0 0;color:#5c4a3e}
-  .card.dim{background:transparent;border:2px dashed #e2cfbb;box-shadow:none}
-  footer{border-top:1px solid #ecdccb;padding:28px 0;color:#8a7466;font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-  @media (max-width:720px){.hero{grid-template-columns:1fr;padding-top:32px}.hero h1{font-size:40px}.mix{height:220px}.mix span{width:150px;height:150px}.cards{grid-template-columns:1fr}}
-</style>
-</head><body><main class="home">
+</head><body>
+<a class="skip" href="#works">본문으로 건너뛰기</a>
 
-<div class="hero">
-  <div>
-    <h1>Wooody's Studio</h1>
-    <p>손에 쥐면 기분 좋아지는 작고 따뜻한 앱과 게임을 만듭니다.<br>모바일과 PC(Steam)에서 만나요.</p>
-    <a class="btn" href="#works">작품 보기</a><a class="btn ghost" href="#contact">문의하기</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/symbol.png" alt="" width="40" height="38">Wooody's Studio</a>
+    <button class="menu-btn" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    <nav class="nav" id="nav">
+      <a href="#works">작품</a>
+      <a href="#news">소식</a>
+      <a class="cta px-corners" href="#contact">문의하기</a>
+    </nav>
   </div>
-  <div class="mix" aria-hidden="true"><span class="y"></span><span class="b"></span><span class="r"></span></div>
-</div>
+</header>
 
-<section id="works">
-  <h2>작품</h2>
-  <div class="cards">
-    <div class="card">
-      <span class="tag">모바일</span><span class="tag soon">준비 중</span>
-      <h3>알록달록</h3>
-      <p><b>물감이 진짜로 섞이는 드로잉 앱.</b> 파랑 위에 노랑을 칠하면 초록이 됩니다. 펜, 마커, 크레용, 수채, 에어브러시로 색을 섞어 나만의 색을 만들어 보세요.</p>
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Indie Game Studio</p>
+      <h1><span class="nw">한 턴만 더,</span> <span class="nw">한 장만 더</span><br><em>자꾸 손이 가는</em> <span class="nw">게임과 앱</span></h1>
+      <p>Wooody's Studio는 오래 붙잡게 되는 게임과 앱을 만드는 인디 스튜디오입니다. 수를 고민하는 전략 게임부터 가볍게 즐기는 앱까지, PC(Steam)와 모바일에서 만나요.</p>
+      <div class="actions">
+        <a class="btn px-corners" href="#works">작품 보기 →</a>
+        <a class="btn ghost px-corners" href="#contact">문의하기</a>
+      </div>
+      <div class="platforms"><span>Mobile</span><span>PC · Steam</span></div>
     </div>
-    <div class="card dim">
-      <span class="tag">PC · Steam</span><span class="tag soon">준비 중</span>
-      <h3>새 게임</h3>
-      <p>Steam에서 선보일 게임을 만들고 있습니다. 곧 소개할게요.</p>
+    <div class="hero-logo">
+      <img src="assets/logo.webp" alt="Wooody's Studio 로고: 픽셀아트 토이푸들 배지" width="720" height="691">
+      <i class="spark o" style="left:-4%;top:14%;--d:.2s" aria-hidden="true"></i>
+      <i class="spark" style="right:-2%;top:6%;--d:1s" aria-hidden="true"></i>
+      <i class="spark dot o" style="right:4%;top:52%;--d:.6s" aria-hidden="true"></i>
+      <i class="spark dot" style="left:6%;top:62%;--d:1.4s" aria-hidden="true"></i>
+      <i class="spark o" style="left:44%;top:-4%;--d:1.8s" aria-hidden="true"></i>
     </div>
   </div>
 </section>
 
+<div class="marquee" aria-hidden="true"><div>
+  <span>WOOODY'S STUDIO</span><span>■</span><span>INDIE GAMES &amp; APPS</span><span>■</span><span>MOBILE</span><span>■</span><span>PC · STEAM</span><span>■</span>
+  <span>WOOODY'S STUDIO</span><span>■</span><span>INDIE GAMES &amp; APPS</span><span>■</span><span>MOBILE</span><span>■</span><span>PC · STEAM</span><span>■</span>
+</div></div>
 
-<section id="contact">
-  <h2>문의</h2>
-  <p>앱 사용 문의, 버그 제보, 제안은 메일로 보내 주세요.<br>
-  <a href="mailto:wooodysstudio@gmail.com">wooodysstudio@gmail.com</a></p>
+<section class="works" id="works">
+  <div class="wrap">
+    <div class="works-head">
+      <div>
+        <p class="eyebrow">Works</p>
+        <h2 class="title">우리가 만드는 것</h2>
+        <p class="lead">지금 만들고 있는 작품입니다. 출시 소식은 이곳에서 가장 먼저 알려 드릴게요.</p>
+      </div>
+    </div>
+    <div class="games">
+      <article class="game px-corners">
+        <div class="thumb"><img src="assets/doodledabble-feature.webp" alt="알록달록: 노랑·파랑·주황 물감 방울이 겹쳐 섞인 그림" width="1024" height="500" loading="lazy"></div>
+        <div class="body">
+          <div class="row">
+            <img class="icon px-corners" src="assets/doodledabble-icon.png" alt="" width="56" height="56" loading="lazy">
+            <h3>알록달록<small>DoodleDabble · Mobile</small></h3>
+          </div>
+          <div class="tags"><span class="tag hot">Google Play 출시 준비 중</span><span class="tag">모바일</span><span class="tag line">드로잉</span></div>
+          <p><b>물감이 진짜로 섞이는 드로잉 앱.</b> 파랑 위에 노랑을 칠하면 초록이 됩니다. 펜, 마커, 크레용, 수채 붓으로 밑그림 77장과 동화책을 칠하고, 나만의 색을 만들어 보세요.</p>
+        </div>
+      </article>
+      <article class="game soon px-corners">
+        <div class="thumb"><div class="qbox px-corners" aria-hidden="true">?</div><span class="soon-label">COMING SOON</span></div>
+        <div class="body">
+          <h3>새 게임<small>Untitled · PC / Steam</small></h3>
+          <div class="tags"><span class="tag">PC · Steam</span><span class="tag line">개발 중</span></div>
+          <p>Steam에서 선보일 게임을 만들고 있습니다. 곧 소개할게요.</p>
+        </div>
+      </article>
+    </div>
+  </div>
 </section>
 
-<footer>
-  <span>© 2026 Wooody's Studio</span>
-  <span><a href="privacy/">개인정보처리방침</a> · <a href="privacy/en.html">Privacy Policy</a></span>
+<section class="news" id="news">
+  <div class="wrap">
+    <p class="eyebrow">News</p>
+    <h2 class="title">스튜디오 소식</h2>
+    <ul class="news-list">
+      <li class="px-corners"><time datetime="2026-12">2026.12</time><span class="tag hot">작품</span><span>알록달록의 Google Play 출시를 준비하고 있습니다.</span></li>
+      <li class="px-corners"><time datetime="2026-12">2026.12</time><span class="tag">스튜디오</span><span>새 스튜디오 로고를 공개했습니다.</span></li>
+      <li class="px-corners"><time datetime="2026-12">2026.12</time><span class="tag">스튜디오</span><span>Wooody's Studio를 시작했습니다.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="box px-corners">
+      <p class="eyebrow">Contact</p>
+      <h2 class="title">이야기 나눠요</h2>
+      <p class="lead">앱 사용 문의, 버그 제보, 제안, 협업 모두 메일로 보내 주세요.</p>
+      <a class="btn px-corners" href="mailto:wooodysstudio@gmail.com">메일 보내기 ✉</a>
+      <span class="mail">wooodysstudio@gmail.com</span>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/symbol.png" alt="" width="32" height="30">© 2026 Wooody's Studio</a>
+    <nav><a href="privacy/">개인정보처리방침</a><a href="privacy/en.html">Privacy Policy</a><a href="mailto:wooodysstudio@gmail.com">문의</a></nav>
+  </div>
 </footer>
-</main></body></html>
+
+<script>
+  const b=document.querySelector('.menu-btn'),n=document.getElementById('nav');
+  b.addEventListener('click',()=>{const o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기')});
+  n.addEventListener('click',e=>{if(e.target.tagName==='A'){n.classList.remove('open');b.setAttribute('aria-expanded','false')}});
+</script>
+</body></html>
