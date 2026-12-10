@@ -134,7 +134,7 @@
   b.addEventListener('click',()=>{const o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기')});
   n.addEventListener('click',e=>{if(e.target.tagName==='A'){n.classList.remove('open');b.setAttribute('aria-expanded','false')}});
   const addr='wooodysstudio@gmail.com',note=document.querySelector('.mail-note');
-  function copyAddr(){(navigator.clipboard?navigator.clipboard.writeText(addr):Promise.reject()).catch(()=>{}).finally(()=>{note.hidden=false})}
+  function copyAddr(){note.hidden=false;try{navigator.clipboard.writeText(addr).catch(()=>{})}catch(e){}}
   document.querySelector('.contact a[href^="mailto:"]').addEventListener('click',copyAddr);
   document.querySelector('.contact .mail').addEventListener('click',copyAddr);
 </script>
