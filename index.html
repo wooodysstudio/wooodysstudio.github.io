@@ -115,7 +115,8 @@
         <a class="sns-btn px-corners" href="https://www.instagram.com/wooodysstudio/" target="_blank" rel="noopener" aria-label="Wooody's Studio Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="12" cy="12" r="4.3" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="17.6" cy="6.4" r="1.4" fill="currentColor"/></svg></a>
         <a class="sns-btn px-corners" href="https://x.com/wooodysstudio" target="_blank" rel="noopener" aria-label="Wooody's Studio X" title="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a>
       </div>
-      <span class="mail">wooodysstudio@gmail.com</span>
+      <button type="button" class="mail" title="눌러서 주소 복사">wooodysstudio@gmail.com</button>
+      <p class="mail-note" role="status" aria-live="polite" hidden>메일 주소를 복사했어요. 메일 앱이 열리지 않으면 붙여 넣어 보내 주세요. <a href="https://mail.google.com/mail/?view=cm&amp;to=wooodysstudio@gmail.com" target="_blank" rel="noopener">Gmail에서 쓰기</a></p>
     </div>
   </div>
 </section>
@@ -132,5 +133,9 @@
   const b=document.querySelector('.menu-btn'),n=document.getElementById('nav');
   b.addEventListener('click',()=>{const o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기')});
   n.addEventListener('click',e=>{if(e.target.tagName==='A'){n.classList.remove('open');b.setAttribute('aria-expanded','false')}});
+  const addr='wooodysstudio@gmail.com',note=document.querySelector('.mail-note');
+  function copyAddr(){(navigator.clipboard?navigator.clipboard.writeText(addr):Promise.reject()).catch(()=>{}).finally(()=>{note.hidden=false})}
+  document.querySelector('.contact a[href^="mailto:"]').addEventListener('click',copyAddr);
+  document.querySelector('.contact .mail').addEventListener('click',copyAddr);
 </script>
 </body></html>
